@@ -1,0 +1,72 @@
+
+@media screen and (min-width:576px) {
+    #dinner-section {
+        .img-section {
+            .dinner-img img {
+                width: 150%;
+                height: auto;
+            }
+        }
+    }
+}
+
+@media screen and (min-width:768px) {
+    .fs-md-14 {
+        font-size: 0.875rem;
+    }
+
+    .fs-md-16 {
+        font-size: 1rem;
+    }
+
+    .fs-md-18 {
+        font-size: 1.125rem;
+    }
+
+    .fs-md-20 {
+        font-size: 1.25rem;
+    }
+
+    .fs-md-24 {
+        font-size: 1.5rem;
+    }
+
+    .fs-md-36 {
+        font-size: 2.25rem;
+    }
+
+    .navbar {
+        .logo {
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+
+    #dinner-section {
+        .js-button {
+            padding-block: 0.75rem;
+        }
+    }
+
+
+}
+
+@media screen and (min-width:992px) {
+    #dinner-section {
+        height: 750px;
+
+        .img-section {
+            height: 100%;
+
+            .dinner-img img {
+                width: auto;
+                height: 750px;
+            }
+        }
+    }
+}
